@@ -14,3 +14,6 @@
 ## Anti-Patterns (Avoid)
 - Neon glow spam that lowers contrast below WCAG AA (4.5:1)
 - Auto-wrapped shell snippets without horizontal scroll
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-design-md-starter)*

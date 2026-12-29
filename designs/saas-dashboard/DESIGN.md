@@ -16,3 +16,6 @@
 - Drop-shadow soup on nested cards (prefer 1px borders)
 - Unbounded horizontal scroll tables on mobile (use responsive summary cards or `overflow-x: auto`)
 - Hero marketing fluff inside an operational workspace
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-design-md-starter)*

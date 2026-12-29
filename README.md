@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freeclaudeskills.top-c85a32)](https://www.freeclaudeskills.top)
 
 An **anti-AI-slop `DESIGN.md` starter pack** for Claude Code: three opinionated, ready-to-drop design systems (SaaS Dashboard, Developer Terminal, Warm Editorial Magazine), a UI review `SKILL.md`, and a zero-dependency Python slop linter (`scripts/design_slop_lint.py`).
 
@@ -27,3 +28,11 @@ python3 scripts/validate.py
 # Lint your frontend file:
 python3 scripts/design_slop_lint.py tests/sloppy.html --format markdown
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Claude Skills — claude-design-md-starter](https://www.freeclaudeskills.top/tool/claude-design-md-starter)
+- **Browse Category**: [Design & Frontend on Free Claude Skills](https://www.freeclaudeskills.top/category/design-frontend)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freeclaudeskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Claude Skills](https://www.freeclaudeskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freeclaudeskills.top/submit) · [Custom engineering & integrations](https://www.freeclaudeskills.top/custom-dev)

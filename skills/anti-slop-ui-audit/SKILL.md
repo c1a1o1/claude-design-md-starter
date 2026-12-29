@@ -10,3 +10,6 @@ description: Audit frontend HTML, CSS, and TSX files to remove generic AI-genera
 3. Replace purple-blue default gradients, nested heavy shadows, and generic placeholder text (`Lorem ipsum`, `Acme Corp`).
 4. Verify mobile layout (390px viewport): `<meta name="viewport">`, no overflow clipping, touch-friendly controls (>=40px height).
 5. Re-run `design_slop_lint.py` and confirm score improves cleanly.
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-design-md-starter)*

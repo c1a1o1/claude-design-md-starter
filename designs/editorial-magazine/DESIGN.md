@@ -13,3 +13,6 @@
 ## Anti-Patterns (Avoid)
 - Cramming 4+ dense columns on narrow screens
 - Generic stock hero gradients competing with readable copy
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-design-md-starter)*
