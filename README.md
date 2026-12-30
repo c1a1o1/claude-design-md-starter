@@ -29,6 +29,8 @@ python3 scripts/validate.py
 python3 scripts/design_slop_lint.py tests/sloppy.html --format markdown
 ```
 
+> **More in this category:** Browse **106+ free Design & Frontend Claude skills** (848+ total in the directory) on [Free Claude Skills](https://www.freeclaudeskills.top/category/design-frontend).
+
 ## Live Setup Guide, Interactive Tools & More
 
 - **Setup Guide & Overview**: [Free Claude Skills — claude-design-md-starter](https://www.freeclaudeskills.top/tool/claude-design-md-starter)
